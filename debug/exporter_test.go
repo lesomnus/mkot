@@ -41,7 +41,7 @@ func TestExporter(t *testing.T) {
 
 	data, err := os.ReadFile(f.Name())
 	x.NoError(err)
-	x.Contains(string(data), `"Value":"foo"`)
+	x.Contains(string(data), `"Body":"foo"`)
 }
 
 // With an explicit sending_queue opt-in the pipeline batches; the record must
@@ -78,7 +78,7 @@ func TestExporterQueueFlushOnShutdown(t *testing.T) {
 
 	data, err := os.ReadFile(f.Name())
 	x.NoError(err)
-	x.Contains(string(data), `"Value":"batched"`)
+	x.Contains(string(data), `"Body":"batched"`)
 }
 
 // Explicit queue settings imply the batching opt-in even without enabled: true;
@@ -115,5 +115,5 @@ func TestExporterQueueSettingsImplyOptIn(t *testing.T) {
 
 	data, err := os.ReadFile(f.Name())
 	x.NoError(err)
-	x.Contains(string(data), `"Value":"queued"`)
+	x.Contains(string(data), `"Body":"queued"`)
 }

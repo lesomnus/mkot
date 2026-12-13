@@ -3,7 +3,7 @@ module github.com/lesomnus/mkot/prometheus
 go 1.26.2
 
 require (
-	github.com/lesomnus/mkot v0.0.0-20261130071542-6644580dec1f
+	github.com/lesomnus/mkot v0.0.0-20261206202930-9b30897e7a7a
 	github.com/prometheus/client_golang v1.25.0
 	go.opentelemetry.io/otel/exporters/prometheus v0.70.0
 	go.opentelemetry.io/otel/sdk/metric v1.48.0
@@ -27,7 +27,7 @@ require (
 	go.opentelemetry.io/otel/log v1.48.0 // indirect
 	go.opentelemetry.io/otel/metric v1.48.0 // indirect
 	go.opentelemetry.io/otel/sdk v1.48.0 // indirect
-	go.opentelemetry.io/otel/sdk/log v1.47.0 // indirect
+	go.opentelemetry.io/otel/sdk/log v1.48.0 // indirect
 	go.opentelemetry.io/otel/trace v1.48.0 // indirect
 	golang.org/x/sys v0.50.0 // indirect
 	google.golang.org/protobuf v1.36.12 // indirect

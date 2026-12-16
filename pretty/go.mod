@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/fatih/color v1.19.0
-	github.com/lesomnus/mkot v0.0.0-20261130071542-6644580dec1f
+	github.com/lesomnus/mkot v0.0.0-20261206202930-9b30897e7a7a
 	github.com/stretchr/testify v1.12.1
 	go.opentelemetry.io/otel v1.48.0
 	go.opentelemetry.io/otel/log v1.48.0

@@ -4,8 +4,8 @@ go 1.26.0
 
 require (
 	github.com/goccy/go-yaml v1.19.2
-	github.com/lesomnus/mkot v0.0.0-20261206202930-9b30897e7a7a
-	github.com/lesomnus/otx v0.0.0-20261206203043-a17d4e026b4a
+	github.com/lesomnus/mkot v0.0.0-20261216151957-49154bad5785
+	github.com/lesomnus/otx v0.0.0-20261216153014-2e0be8e6d728
 	go.opentelemetry.io/otel/log v1.48.0
 	go.opentelemetry.io/otel/metric v1.48.0
 	go.opentelemetry.io/otel/sdk v1.48.0
